@@ -45,6 +45,6 @@ JAX_PLATFORMS=cpu python reproduce.py train --method hiql-ctde --smoke
 
 ## Implementation
 
-Gaussian PGLS uses a stopped latent for low-level imitation. Its stopped raw-goal reference mean guides the low-level policy and local encoder. Matched Flow-PGLS uses student flow matching, raw-goal reference flow matching, and vector-field distillation with coefficients of 1. The student flow-matching term comes from the matched experiment archive. Eq. S-16 of the submitted supplement omits that term. The centralized value update follows the archived MangoBench implementation, using a shared expectile weight and summing the two head losses. Eq. S-2 writes an average of separately weighted head losses.
+Gaussian PGLS uses a stopped latent for low-level imitation. Its stopped raw-goal reference mean guides the low-level policy and local encoder. Matched Flow-PGLS uses student flow matching, raw-goal reference flow matching, and vector-field distillation with coefficients of 1. The student flow-matching term comes from the matched experiment archive. The centralized value update follows the archived MangoBench implementation, using a shared expectile weight and summing the two head losses.
 
 The locomotion environments and underlying HIQL code are based on MangoBench. [Upstream MangoBench locomotion repository](https://github.com/SYSU-SAIL/mangobench-locomotion)
