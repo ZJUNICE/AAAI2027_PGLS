@@ -1,8 +1,12 @@
 # Policy-Guided Latent Subgoal Learning
 
-This repository contains Gaussian PGLS, matched Flow-PGLS, and the archived baseline implementations for MangoBench locomotion tasks.
+🎉 **Our paper has been accepted at AAAI 2027!**
 
-[AAAI 2027 paper with appendix (arXiv PDF)](https://arxiv.org/pdf/2612.28626)
+**Policy-Guided Latent Subgoal Learning for Hierarchical Offline Multi-Agent Goal-Conditioned Reinforcement Learning**
+
+[Read the full paper with appendix (arXiv PDF)](https://arxiv.org/pdf/2612.28626)
+
+This repository contains Gaussian PGLS, matched Flow-PGLS, and the archived baseline implementations for MangoBench locomotion tasks.
 
 ## Quick start
 
