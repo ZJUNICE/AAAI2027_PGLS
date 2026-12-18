@@ -2,6 +2,8 @@
 
 This repository contains Gaussian PGLS, matched Flow-PGLS, and the archived baseline implementations for MangoBench locomotion tasks.
 
+[AAAI 2027 paper with appendix (arXiv PDF)](https://arxiv.org/pdf/2612.28626)
+
 ## Quick start
 
 Use Python 3.10 and run these commands from the repository root.
